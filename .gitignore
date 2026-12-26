@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Large datasets & model weights (do not commit to Git)
+*.pt
+*.pth
+*.pth.tar
+*.bin
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.zip
+*.tar
+*.gz
+dataset/
+weights/
+checkpoints/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
